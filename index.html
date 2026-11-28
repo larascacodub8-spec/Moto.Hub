@@ -5,31 +5,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
+ <script src="js/script.js" defer></script>
     <link rel="icon" href="assets/images/icon.svg" type="image/x-icon">
     <meta name="description"
         content="MotoHub — профессиональная мотошкола. Обучение вождению мотоцикла с нуля, подготовка к сдаче на категорию A, курсы городской езды.">
     <meta property="og:title" content="MotoHub — Мотошкола">
     <meta property="og:description" content="Твой первый шаг к свободе. Обучение вождению мотоциклов.">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <title>MotoHub</title>
 </head>
 
 <body>
 
-    <header class="header">
-        <a class="header-logo" href="#">
-            <span class="header-text">MotoHub</span>
-        </a>
+<header class="header">
+    <a class="header-logo" href="#">
+        <span class="header-text">MotoHub</span>
+    </a>
 
-        <nav class="nav">
-            <a class="nav-link" href="#main">Главная</a>
-            <a class="nav-link" href="#about">О нас</a>
-            <a class="nav-link" href="#courses">Курсы</a>
-            <a class="nav-link" href="#contact">Контакты</a>
-            <a class="nav-link" href="#faq">Вопросы</a>
-        </nav>
+    <nav class="nav" id="nav">
+        <a class="nav-link" href="#main">Главная</a>
+        <a class="nav-link" href="#about">О нас</a>
+        <a class="nav-link" href="#courses">Курсы</a>
+        <a class="nav-link" href="#contact">Контакты</a>
+        <a class="nav-link" href="#faq">Вопросы</a>
+    </nav>
 
-        <a class="btn" href="#contact">Записаться</a>
-    </header>
+    <a class="btn" href="#contact">Записаться</a>
+
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+    </button>
+</header>
 
     <section class="hero">
         <div class="container hero-container">
@@ -92,7 +100,7 @@
         <div class="courses-grid">
             
             <div class="course-card">
-                <h3 class="course-title">Базовый (Категория A1/А2)</h3>
+                <h3 class="course-title">Базовый <br> (Категория A1/А2)</h3>
                 <p class="course-desc">Для тех, кто хочет освоить мотоцикл с нуля и уверенно ездить по городу.</p>
                 <div class="course-price">2500 лей</div>
                 <ul class="course-list">
@@ -105,7 +113,7 @@
             </div>
 
             <div class="course-card">
-                <h3 class="course-title">Полная категория А при наличии прав категории B</h3>
+                <h3 class="course-title">Полная категория А <br>при наличии прав категории B</h3>
                 <p class="course-desc">Полный курс для сдачи экзамена в МРЭО и получения прав.</p>
                 <div class="course-price">2000 лей</div>
                 <ul class="course-list">
@@ -126,6 +134,7 @@
                     <li>Индивидуальное и безопасное повышение навыков</li>
                     <li>Спецплощадка и трек</li>
                     <li>Работа с наклонами и свешиваниями</li>
+                    <li>Пошаговый план роста от базовых упражнений к уверенной работе на треке</li>
                     <li>Разбор видеозаписи ваших проездов</li>
                 </ul>
                 <a href="#contact" class="btn">Записаться</a>
@@ -148,8 +157,151 @@
     </div>
 </section>
 
+<section class="faq-section" id="faq">
+  <div class="container">
+    <div class="hero-badge" style="margin: 0 auto 15px auto; display: table;">
+      <span class="badge-dot"></span> FAQ
+    </div>
+    <h2 class="section-title text-center">Часто задаваемые вопросы</h2>
 
+    <div class="faq-accordion">
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Предоставляется ли экипировка для занятий?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Да, мы бесплатно предоставляем всю необходимую защитную экипировку для занятий (шлем, подшлемник, наколенники и защиту). Если у вас уже есть свой личный шлем или экипировка, вы легко можете заниматься в них. Главное от вас — прийти в удобной обуви и плотных джинсах.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Я ни разу не сидел(а) на мотоцикле. У меня получится?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>70% наших учеников приходят с нуля! Обучение начинается с базовых вещей: посадка, баланс, работа с сцеплением и газом на закрытой площадке. Инструктор шаг за шагом ведет вас до полной уверенности.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>На каких мотоциклах проходит обучение?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Наш автопарк состоит из современных и маневренных мотоциклов (оснащенных дугами безопасности), идеально подходящих как для новичков, так и для подготовки к сдаче экзамена на категории A, A1 и A2.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Со скольки лет можно начинать обучение?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Начать практические занятия на закрытой площадке можно с 16 лет (на категорию A1) при наличии письменного согласия родителей. На категорию А2 с 18 лет. На категорию A — с 24 лет (или с 20 лет при наличии стажа не менее двух лет).</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="steps">
+    <div class="container">
+        <h2 class="section-title">Как начать заниматься</h2>
+        <div class="steps-grid">
+
+            <div class="step" style="--c: #ff007a;">
+                <div class="step-top">
+                    <span class="step-num">01</span>
+                    <span class="step-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </span>
+                </div>
+                <h4>Заявка</h4>
+                <p>Оставляете заявку или звоните нам</p>
+            </div>
+
+            <div class="step" style="--c: #a855f7;">
+                <div class="step-top">
+                    <span class="step-num">02</span>
+                 <span class="step-icon">
+    <i class="fa-solid fa-motorcycle"></i>
+</span>
+                </div>
+                <h4>Пробный урок</h4>
+                <p>Пробуете первое занятие с инструктором</p>
+            </div>
+
+            <div class="step" style="--c: #55e0f6;">
+                <div class="step-top">
+                    <span class="step-num">03</span>
+                    <span class="step-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                    </span>
+                </div>
+                <h4>График</h4>
+                <p>Составляем удобное расписание тренировок</p>
+            </div>
+
+            <div class="step" style="--c: #d23449;">
+                <div class="step-top">
+                    <span class="step-num">04</span>
+                    <span class="step-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+                    </span>
+                </div>
+                <h4>Права и свобода</h4>
+                <p>Сдаёте экзамен и уверенно выезжаете на дорогу</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+<section class="contact" id="contact">
+    <div class="container">
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h2 class="section-title">Запишись на пробное занятие</h2>
+                <p>Оставь заявку, и мы перезвоним в течение 15 минут, чтобы ответить на все вопросы.</p>
+
+                <div class="contact-details">
+                    <p><strong>Телефон:</strong> +373 68993625</p>
+                    <p><strong>Адрес:</strong> г. Бельцы, ул. Ивана Франко 44А</p>
+                    <p><strong>Время работы:</strong> Будние дни с 09:00 до 12:00 и 17:00 до 18:30</p>
+                </div>
+
+                <div class="contact-map">
+                    <iframe
+                        src="https://maps.google.com/maps?q=47.781475,27.907578&z=16&output=embed"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        allowfullscreen
+                        title="Карта: автошкола">
+                    </iframe>
+                </div>
+            </div>
+
+            <form class="contact-form" id="telegramForm">
+                <input type="text" name="name" id="name" placeholder="Ваше имя" required>
+                <input type="tel" name="phone" id="phone" placeholder="Ваш телефон" required>
+                <input type="text" name="schoolName" id="schoolName" placeholder="Название автошколы, в которой вы учились" required>
+
+                <select name="course" id="course">
+                    <option value="" disabled selected>Выберите курс</option>
+                    <option value="Базовый (Категория A1 A2)">Базовый (Категория A1 A2)</option>
+                    <option value="Полная категория A">Полная категория A</option>
+                    <option value="Продвинутый / Трек">Продвинутый / Трек</option>
+                    <option value="Индивидуальное обучение">Индивидуальное обучение</option>
+                </select>
+
+                <button type="submit" class="btn">Отправить заявку</button>
+            </form>
+        </div>
+    </div>
+</section>
 
 </body>
-
 </html>
